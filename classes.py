@@ -37,7 +37,7 @@ class Record:
     def edit_phone(self, old_phone, new_phone):
         for p in self.phones:
             if p.value == old_phone:
-                p.value = new_phone
+                p.value = Phone(new_phone).value
                 return
         raise ValueError(f"Phone {old_phone} not found")
 
